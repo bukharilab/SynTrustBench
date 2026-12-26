@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="630" alt="SynTrustBench — Bukhari Lab"></p>
+
 # SynTrustBench
 
 <p align="center"><strong>Benchmarking Synthetic Clinical Data with Calibrated False-Positive Rates and Certified Limits of Detection</strong><br>Neeam Shahriar Hayder · Behraj Khan · Syed Ahmad Chan Bukhari<br>A research project by <a href="https://bukharilab.org/">Bukhari Lab</a></p>

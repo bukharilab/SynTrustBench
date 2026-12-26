@@ -1,5 +1,12 @@
 # SynTrustBench
 
+<p align="center"><strong>Benchmarking Synthetic Clinical Data with Calibrated False-Positive Rates and Certified Limits of Detection</strong><br>Neeam Shahriar Hayder · Behraj Khan · Syed Ahmad Chan Bukhari<br>A research project by <a href="https://bukharilab.org/">Bukhari Lab</a></p>
+<p align="center"><a href="https://www.medrxiv.org/content/10.64898/2026.08.05.26359803v2"><img src="https://img.shields.io/badge/medRxiv-Latest_Preprint-7e3c96?style=for-the-badge" alt="Latest preprint"></a> <a href="https://huggingface.co/datasets/BukhariLab/SynTrustBench"><img src="https://img.shields.io/badge/Hugging_Face-Benchmark_Card-DAA520?style=for-the-badge" alt="Hugging Face benchmark card"></a></p>
+
+**Latest manuscript (v2):** [Read the November 2026 preprint](https://www.medrxiv.org/content/10.64898/2026.08.05.26359803v2). The revised study evaluates calibration and limits of detection for synthetic clinical data metrics. The installation, evidence-assessment and executable evaluation documentation below describes the repository as currently released; consult the manuscript version and repository revision for exact reproduction.
+
+The [Hugging Face card](https://huggingface.co/datasets/BukhariLab/SynTrustBench) provides project documentation and links. It currently hosts no benchmark records or source clinical data.
+
 SynTrustBench evaluates trustworthiness claims about synthetic clinical data in two
 complementary ways:
 
@@ -147,6 +154,8 @@ outputs alone are not evidence that every failure is detected selectively.
 
 ## Citation and license
 
-SynTrustBench: An Evidence-Gated and Executable Benchmark for Trustworthiness Claims in Synthetic Clinical Data
-Neeam Shahriar Hayder, Syed Ahmad Chan Bukhari
-doi: https://doi.org/10.64898/2026.08.05.26359803
+**Latest version:** Hayder, N. S., Khan, B., & Bukhari, S. A. C. (2026). *SynTrustBench: Benchmarking Synthetic Clinical Data with Calibrated False-Positive Rates and Certified Limits of Detection*. medRxiv v2. https://doi.org/10.64898/2026.08.05.26359803
+
+[Original v1 preprint](https://www.medrxiv.org/content/10.64898/2026.08.05.26359803v1): *SynTrustBench: An Evidence-Gated and Executable Benchmark for Trustworthiness Claims in Synthetic Clinical Data* (Neeam Shahriar Hayder and Syed Ahmad Chan Bukhari).
+
+See the repository license for software terms; no blanket redistribution permission for underlying clinical data is implied.
